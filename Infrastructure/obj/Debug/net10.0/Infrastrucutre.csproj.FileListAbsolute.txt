@@ -1,0 +1,17 @@
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Infrastrucutre.deps.json
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Infrastrucutre.dll
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Infrastrucutre.pdb
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Application.dll
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Domain.dll
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Application.pdb
+D:\C#\User_Identity\Infrastructure\bin\Debug\net10.0\Domain.pdb
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.csproj.AssemblyReference.cache
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.AssemblyInfoInputs.cache
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.AssemblyInfo.cs
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.csproj.CoreCompileInputs.cache
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastr.4A200499.Up2Date
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.dll
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\refint\Infrastrucutre.dll
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\Infrastrucutre.pdb
+D:\C#\User_Identity\Infrastructure\obj\Debug\net10.0\ref\Infrastrucutre.dll

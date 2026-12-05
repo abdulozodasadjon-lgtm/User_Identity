@@ -1,0 +1,47 @@
+@WebAPI_HostAddress = https://localhost:7095
+
+### Register and check the configured SMTP inbox for the confirmation link.
+POST {{WebAPI_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "firstName": "Test",
+  "lastName": "User",
+  "age": 25,
+  "email": "user@example.com",
+  "password": "StrongPass123"
+}
+
+### Sign in after confirming the email.
+POST {{WebAPI_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "StrongPass123"
+}
+
+### Replace TOKEN with the access token returned by login.
+GET {{WebAPI_HostAddress}}/api/users/me
+Authorization: Bearer TOKEN
+
+### Public list and public user details.
+GET {{WebAPI_HostAddress}}/api/users
+
+###
+GET {{WebAPI_HostAddress}}/api/users/1
+
+### Replace ADMIN_TOKEN with a token for a configured, verified admin account.
+PUT {{WebAPI_HostAddress}}/api/users/1
+Authorization: Bearer ADMIN_TOKEN
+Content-Type: application/json
+
+{
+  "firstName": "Updated",
+  "lastName": "User",
+  "age": 26
+}
+
+###
+DELETE {{WebAPI_HostAddress}}/api/users/1
+Authorization: Bearer ADMIN_TOKEN
